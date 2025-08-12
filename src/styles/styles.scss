@@ -1,0 +1,8 @@
+@import './_variables.scss';
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:Inter, Roboto, Arial, sans-serif; background:var(--app-bg); color:#222; }
+.app-layout{ display:flex; height:100vh; }
+.main-content{ flex:1; padding:1rem; overflow:auto; }
+.sidebar{ width:var(--sidebar-width); background:var(--app-surface); transition:width .2s; }
+.sidebar.collapsed{ width:var(--sidebar-collapsed-width); }
+.btn-primary{ background-color:var(--app-primary); color:var(--app-primary-contrast); padding:.5rem 1rem; border-radius:6px; border:none;}
